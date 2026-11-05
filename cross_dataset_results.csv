@@ -1,0 +1,4 @@
+Experiment,Training datasets,Test dataset,Train examples,Test examples,Test positive rate,Accuracy,Macro F1,Hallucination precision,Hallucination recall,ROC-AUC
+A,RAGTruth + HaluEval-General,HaluEval-Dialogue,22297,10000,0.501,0.4973,0.3365,0.3731,0.005,0.5076
+B,RAGTruth + HaluEval-Dialogue,HaluEval-General,27790,4507,0.1808,0.7511,0.4905,0.1727,0.0994,0.4941
+C,HaluEval-Dialogue + HaluEval-General,RAGTruth,14507,17790,0.4308,0.546,0.3892,0.3147,0.0457,0.3877
