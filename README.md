@@ -54,7 +54,7 @@ The datasets were combined and preprocessed to create a unified response-level h
 
 The fine-tuned model and deployment files are available here:
 
-[View BERT Hallucination Detection Model]([https://huggingface.co/wasimasultana230/bert-hallucination-detector])
+[View BERT Hallucination Detection Model](https://huggingface.co/wasimasultana230/bert-hallucination-detector)
 
 ## Live Application
 
