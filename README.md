@@ -5,7 +5,7 @@ A research project focused on detecting hallucinations in Large Language Model (
 ## Research Information
 
 - **Researcher:** Wasima Sultana
--                 Sadia Ahmed Chowdhury
+                  Sadia Ahmed Chowdhury
 - **Research Area:** Natural Language Processing (NLP)
 - **Task:** Response-Level Hallucination Detection
 
@@ -54,8 +54,7 @@ The datasets were combined and preprocessed to create a unified response-level h
 
 The fine-tuned model and deployment files are available here:
 
-[View BERT Hallucination Detection Model](https://huggingface.co/wasimasultana230/hallucination-detector)
-
+[View BERT Hallucination Detection Model](https://huggingface.co/wasimasultana230/bert-hallucination-detector)
 ## Live Application
 
 The model can be tested through the deployed Hugging Face application:
