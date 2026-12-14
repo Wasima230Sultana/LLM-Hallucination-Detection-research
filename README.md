@@ -92,7 +92,7 @@ The Earth is the largest planet in the Solar System.
 
 Expected classification: Hallucinated.
 
-*Note: These are illustrative examples, not guaranteed predictions. Actual outputs depend on the model.*
+* **Note:** The examples provided are illustrative and intended to demonstrate how the system works. They do not represent guaranteed predictions. Actual predictions may vary depending on the input text and the model's learned patterns.*
 
 ## Technology Stack
 
