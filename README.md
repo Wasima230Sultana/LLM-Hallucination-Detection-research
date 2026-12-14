@@ -4,8 +4,7 @@ A research project focused on detecting hallucinations in Large Language Model (
 
 ## Research Information
 
-- **Researcher:** Wasima Sultana
-                  Sadia Ahmed Chowdhury
+- **Researcher:** Wasima Sultana, Sadia Ahmed Chowdhury
 - **Research Area:** Natural Language Processing (NLP)
 - **Task:** Response-Level Hallucination Detection
 
@@ -75,16 +74,7 @@ The model can be tested through the deployed Hugging Face application:
 
 ### Example Test Cases
 
-**Test Case 1: Historically Correct Response**
-
-Input:
-```text
-Charles Babbage is known as the Father of the Computer.
-```
-
-Expected classification: Non-Hallucinated.
-
-**Test Case 2: Factually Incorrect Response**
+**Test Case 1: Factually Incorrect Response**
 
 Input:
 ```text
@@ -93,7 +83,7 @@ The capital of France is Berlin.
 
 Expected classification: Hallucinated.
 
-**Test Case 3: Another Incorrect Response**
+**Test Case 2: Another Incorrect Response**
 
 Input:
 ```text
